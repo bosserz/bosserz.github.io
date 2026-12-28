@@ -32,7 +32,7 @@ the-bund,sight,area,The Bund,外滩,121.490317,31.239703,,,1,14:00,Best skyline 
 | `name_zh` | Shown large in the app for taxi drivers; use the official name |
 | `lng`, `lat` | **GCJ-02** from AMap (see below). Leave empty if you don't have them yet |
 | `address_zh`, `notes` | Optional |
-| `day`, `time`, `tip` | Itinerary (optional): trip day (1–4), visiting time `HH:MM`, and a tip shown on the place card |
+| `day`, `time`, `tip` | Itinerary (optional): trip day (1–6), visiting time `HH:MM`, and a tip shown on the place card |
 
 Quote any field that contains a comma: `"上海市, 黄浦区"`.
 
@@ -46,15 +46,15 @@ While `npm run dev` is running, saving the CSV rebuilds the data and reloads the
 
 `npm run build` **fails** on any error, so a broken CSV can't be deployed.
 
-## Itinerary (Day 1–4 = Fri 1 – Mon 4 Jan 2027)
+## Itinerary (Day 1–6 = Wed 30 Dec 2026 – Mon 4 Jan 2027)
 
 The plan from `../SHANGHAI_ITINERARY.md` lives in the `day`, `time` and `tip` columns of `data/places.csv`.
 
-- **In the app:** the day chips under the filters (`All days`, `Day 1 · Fri 1 Jan`, …) switch to that day's view. Stops are numbered in visiting order (sorted by `time`) and joined by a dashed route. The banner's **Timeline** button opens the day as an ordered list with times and tips.
+- **In the app:** the day chips under the filters (`All days`, `Day 1 · Wed 30 Dec`, …) switch to that day's view. Stops are numbered in visiting order (sorted by `time`) and joined by a dashed route. The banner's **Timeline** button opens the day as an ordered list with times and tips.
 - **During the trip,** the app opens on today's day automatically; otherwise it opens on the last day you viewed.
 - **To change the plan,** edit `day` and `time` in the CSV. Stops with the same time keep their CSV order.
 - **To move the dates or rename a day,** edit `TRIP_START` and `DAYS` in `src/trip.ts`.
-- **Not on the map:** "Pudong riverside promenade" (Day 2, ~19:00) isn't a place in the CSV, so it's mentioned in Shanghai Tower's tip instead. Malkonig is unscheduled until it has coordinates.
+- **Not on the map:** Day 4 is the Hangzhou day trip, which is outside the CSV's Shanghai bounds, so its timeline shows the `note` from `src/trip.ts` instead of pins. Malkonig is unscheduled until it has coordinates.
 
 ## Getting coordinates (GCJ-02)
 

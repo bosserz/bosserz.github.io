@@ -292,7 +292,7 @@ function renderTimeline(day: number): void {
           </span>
           <span class="row__dist">${distanceLabel(p)}</span>
         </button></li>`)
-      .join('')}</ol>` : '<p class="list__empty">Nothing matches these filters.</p>'}`;
+      .join('')}</ol>` : `<p class="list__empty">${info.note ? esc(info.note) : 'Nothing matches these filters.'}</p>`}`;
 }
 
 function renderList(): void {
@@ -379,7 +379,7 @@ function setDay(day: number | null, { fit = true } = {}): void {
     const n = places.filter((p) => p.day === day).length;
     banner.style.setProperty('--day', info.color);
     $('daybanner-title').textContent = `${dateLabel(day)} · ${info.title}`;
-    $('daybanner-meta').textContent = `${n} stops`;
+    $('daybanner-meta').textContent = n ? `${n} stops` : 'Outside Shanghai';
   }
 
   markers?.render(state);
