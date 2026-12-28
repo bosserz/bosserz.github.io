@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#6863ad"/><stop offset=".62" stop-color="#ffb599"/></linearGradient>
+    <g id="house">
+      <path fill="#af4d43" d="M-22 0h44v19h-44z"/>
+      <path fill="#1a2446" d="M-32 0q12 0 22-11h20Q20 0 32 0L22 4h-44zM-25 18h50v4h-50z"/>
+      <path stroke="#ffcf65" stroke-width="7" stroke-dasharray="5 4" d="M-16 11h35"/>
+      <path stroke="#ff9253" stroke-width="2" fill="none" d="M-32 0l10 4h44l10-4"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h400v300H0z"/>
+  <circle fill="#fff4cd" cx="239" cy="76" r="33"/>
+  <path fill="#916492" d="M0 59l110 27 48 55 28-42 13-7 42 59 55-50 35 18 69-35v216H0z"/>
+  <path fill="#524f88" d="M0 0h46l58 63 35 87 74 62 73-86 34-12 53-114h27v300H0z"/>
+  <path fill="#283563" d="M0 27l66 48 44 89 58 26 33 110H0zm400 22-62 44-22 73-60 41-51 93h195z"/>
+  <path fill="#192548" d="M0 79l61 32 42 90 39 6 32 93H0zm400 35-60 64-10 37-54 13-35 72h159z"/>
+  <path fill="none" stroke="#171e38" stroke-width="9" d="M106 212q101 46 203 0"/>
+  <path fill="none" stroke="#ffba54" stroke-width="4" stroke-dasharray="3 5" d="M106 206q101 46 203 0"/>
+  <use href="#house" x="47" y="72"/><use href="#house" x="47" y="93"/><use href="#house" x="91" y="119"/><use href="#house" x="90" y="140"/><use href="#house" x="133" y="169"/><use href="#house" x="352" y="119"/><use href="#house" x="327" y="149"/><use href="#house" x="290" y="179"/><use href="#house" x="338" y="187"/>
+  <g transform="scale(1.65)"><use href="#house" x="29" y="134"/><use href="#house" x="29" y="155"/><use href="#house" x="69" y="166"/><use href="#house" x="219" y="150"/><use href="#house" x="185" y="173"/></g>
+</svg>

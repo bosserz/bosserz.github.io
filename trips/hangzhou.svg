@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#ff9271"/><stop offset="1" stop-color="#ffe9ac"/></linearGradient>
+    <linearGradient id="lake" x2="0" y2="1"><stop stop-color="#ffca89"/><stop offset="1" stop-color="#549fa1"/></linearGradient>
+    <g id="tier"><path fill="#d66945" d="M-19 0h38v15h-38z"/><path d="M-32 0Q-13-1 0-14Q13-1 32 0L23 5H-23Z"/><path stroke="#ffce80" stroke-width="4" d="M-11 7v6M0 7v6M11 7v6"/></g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h400v190H0z"/>
+  <circle fill="#fff0b7" cx="133" cy="111" r="56"/>
+  <path fill="#ed996c" d="M0 104l49 16 49 25 83-22 23 5 61-29 135 20v80H0z"/>
+  <path fill="#bb7972" d="M0 124q51 2 100 44l46-14 23 5 62-23 88 21 81-40v80H0z"/>
+  <path fill="#466778" d="M0 148l67 16 66 21 97-19 61-20 63 7 46-16v57H0z"/>
+  <path fill="url(#lake)" d="M0 183h400v117H0z"/>
+  <path stroke="#fff0be" stroke-width="3" d="M75 188h112m-88 7h60m-45 8h59m-96 8h66m-40 11h54m-25 12h50m-99 13h69m-23 12h41m-65 18h51"/>
+  <g fill="#203f50" transform="translate(284 88)">
+    <path d="M-2 0l2-29 2 29M-25 65h50v17h-50"/>
+    <use href="#tier" y="59" transform="scale(1.15 1)"/><use href="#tier" y="44"/><use href="#tier" y="29" transform="scale(.92 1)"/><use href="#tier" y="14" transform="scale(.84 1)"/><use href="#tier" transform="scale(.73 1)"/>
+  </g>
+  <path fill="#204454" d="M165 193q98-45 150-32l85-35v74zM0 170l77 16-77 4z"/>
+  <path fill="#16394a" d="M168 245h73l-15 7h-42zM185 243q14-27 34 0zM180 242v-24l-18 24z"/>
+  <path stroke="#245565" stroke-width="2" fill="none" d="M49 68l9 4 8-8m9-13 8 3 7-6m82 205h62m-43 6h22m68-45h99m-72 8h35m-321 9h43"/>
+</svg>
